@@ -1,0 +1,213 @@
+{
+  "mel_raw_rows": 34857,
+  "mel_raw_cols": 21,
+  "mel_missing_pct_raw": {
+    "BuildingArea": 60.6,
+    "YearBuilt": 55.4,
+    "Landsize": 33.9,
+    "Car": 25.0,
+    "Bathroom": 23.6,
+    "Bedroom2": 23.6,
+    "Longtitude": 22.9,
+    "Lattitude": 22.9,
+    "Price": 21.8,
+    "Distance": 0.0,
+    "Postcode": 0.0,
+    "CouncilArea": 0.0,
+    "Regionname": 0.0,
+    "Propertycount": 0.0
+  },
+  "mel_price_missing": 7610,
+  "mel_duplicates_removed": 2,
+  "mel_date_min": "2016-01-28",
+  "mel_date_max": "2018-03-17",
+  "mel_text_unique": {
+    "before": {
+      "Suburb": 345,
+      "SellerG": 349,
+      "CouncilArea": 33,
+      "Regionname": 8
+    },
+    "after": {
+      "Suburb": 343,
+      "SellerG": 345,
+      "CouncilArea": 33,
+      "Regionname": 8
+    }
+  },
+  "mel_invalid": {
+    "YearBuilt": 2,
+    "BuildingArea": 61,
+    "Bathroom": 34,
+    "Landsize (houses)": 171
+  },
+  "mel_rows_if_dropna": 8763,
+  "mel_rows_clean": 27245,
+  "mel_price": {
+    "mean": 1050199.3440998348,
+    "median": 870000.0,
+    "min": 85000.0,
+    "max": 11200000.0,
+    "skew_raw": 2.5888525659013744,
+    "skew_log": 0.33580194599117485,
+    "skew_boxcox": 0.0005292084382717614,
+    "boxcox_lambda": -0.21550553416610838
+  },
+  "mel_median_by_type": {
+    "h": 1015000.0,
+    "t": 850000.0,
+    "u": 580000.0
+  },
+  "mel_median_by_region": {
+    "Western Victoria": 412125.0,
+    "Northern Victoria": 565000.0,
+    "Eastern Victoria": 679000.0,
+    "Western Metropolitan": 750000.0,
+    "Northern Metropolitan": 752500.0,
+    "South-Eastern Metropolitan": 811250.0,
+    "Eastern Metropolitan": 1014999.9999999999,
+    "Southern Metropolitan": 1250000.0
+  },
+  "mel_iqr_outliers": {
+    "Price": 1278,
+    "Rooms": 23,
+    "Distance": 1188,
+    "Bathroom": 243,
+    "Car": 1174,
+    "Landsize": 559,
+    "BuildingArea": 680,
+    "YearBuilt": 1297,
+    "Propertycount": 727
+  },
+  "mel_caps": {
+    "Landsize": [
+      0.0,
+      2033.0
+    ],
+    "BuildingArea": [
+      44.0,
+      361.0
+    ],
+    "Rooms": [
+      1.0,
+      7.0
+    ],
+    "Car": [
+      0.0,
+      7.0
+    ],
+    "Bathroom": [
+      1.0,
+      5.0
+    ]
+  },
+  "mel_corr_logprice": {
+    "YearBuilt": -0.295,
+    "Lattitude": -0.231,
+    "Distance": -0.21,
+    "Propertycount": -0.085,
+    "BuildingArea_missing": -0.041,
+    "YearBuilt_missing": -0.029,
+    "SaleYear": -0.01,
+    "SaleMonth": 0.015,
+    "Postcode": 0.03,
+    "Longtitude": 0.249,
+    "Car": 0.26,
+    "Landsize": 0.294,
+    "Bathroom": 0.428,
+    "Rooms": 0.531,
+    "BuildingArea": 0.546
+  },
+  "mel_final_shape": [
+    27245,
+    29
+  ],
+  "bank_raw_rows": 45211,
+  "bank_raw_cols": 17,
+  "bank_unknown_pct": {
+    "job": 0.6,
+    "education": 4.1,
+    "contact": 28.8,
+    "poutcome": 81.7
+  },
+  "bank_pdays_never_pct": 81.73674548229414,
+  "bank_target": {
+    "no": 39922,
+    "yes": 5289
+  },
+  "bank_yes_pct": 11.698480458295547,
+  "bank_rate_by_job": {
+    "blue-collar": 7.4,
+    "entrepreneur": 8.3,
+    "housemaid": 8.8,
+    "services": 8.9,
+    "technician": 11.1,
+    "self-employed": 11.8,
+    "admin.": 12.2,
+    "management": 13.8,
+    "unemployed": 15.5,
+    "retired": 22.8,
+    "student": 28.7
+  },
+  "bank_rate_by_month": {
+    "jan": 10.1,
+    "feb": 16.6,
+    "mar": 52.0,
+    "apr": 19.7,
+    "may": 6.7,
+    "jun": 10.2,
+    "jul": 9.1,
+    "aug": 11.0,
+    "sep": 46.5,
+    "oct": 43.8,
+    "nov": 10.2,
+    "dec": 46.7
+  },
+  "bank_rate_by_poutcome": {
+    "none": 9.2,
+    "failure": 12.6,
+    "other": 16.7,
+    "success": 64.7
+  },
+  "bank_duration_median": {
+    "no": 164.0,
+    "yes": 426.0
+  },
+  "bank_rate_by_contact": {
+    "cellular": 14.9,
+    "telephone": 13.4,
+    "unknown": 4.1
+  },
+  "bank_iqr_outliers": {
+    "age": 487,
+    "balance": 4729,
+    "day": 0,
+    "duration": 3235,
+    "campaign": 3064,
+    "previous": 8257
+  },
+  "bank_caps": {
+    "campaign": 16.0,
+    "previous": 9.0
+  },
+  "bank_balance_skew": {
+    "raw": 8.360308326166326,
+    "yeo_johnson": 1.0985826092029978
+  },
+  "bank_final_shape": [
+    45211,
+    40
+  ],
+  "bank_mi_top10": {
+    "pdays": 0.0304,
+    "poutcome_success": 0.0293,
+    "balance": 0.0189,
+    "housing": 0.0186,
+    "poutcome_none": 0.0186,
+    "contact_unknown": 0.0147,
+    "previous": 0.014,
+    "age": 0.0124,
+    "prev_contacted": 0.0108,
+    "month_may": 0.0087
+  }
+}
